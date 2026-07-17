@@ -6,7 +6,7 @@ Production-ready Next.js SaaS Starter template optimized for AI-assisted develop
 
 Deploy this production-ready template directly to Deployxa Cloud.
 
-[![Deploy with Deployxa](branding/deploy-button.svg)](https://deployxa.com/dashboard/new?repo=https%3A%2F%2Fgithub.com%2Fdeployxa-templates%2Fdeployxa-saas-starter&template=saas-starter&framework=nextjs&branch=main&name=deployxa-saas-starter&runtime=Node.js+20&package_manager=npm&build_command=npm+run+build&start_command=npm+run+start&dockerfile=Dockerfile&version=1.0.0&build_time=90s&image_size=290MB&env_vars=NODE_ENV%2CPORT%2CNEXT_PUBLIC_APP_URL%2CDATABASE_URL%2CNEXTAUTH_SECRET%2CNEXTAUTH_URL)
+[![Deploy with Deployxa](branding/deploy-button.svg)](https://deployxa.com/dashboard/new?repo=https://github.com/deployxa-templates/deployxa-saas-starter)
 
 ### Or deploy using the CLI
 
